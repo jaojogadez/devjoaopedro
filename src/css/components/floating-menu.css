@@ -1,0 +1,121 @@
+/* ========================================
+   MENU FLUTUANTE
+   Menu fixo no canto inferior esquerdo
+   ======================================== */
+
+.floating-menu {
+    position: fixed;
+    bottom: var(--spacing-lg);
+    left: var(--spacing-lg);
+    z-index: var(--z-floating);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+/* Botão Principal (Toggle) */
+.floating-menu-toggle {
+    width: 60px;
+    height: 60px;
+    border-radius: var(--border-radius-full);
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-lg);
+    transition: all var(--transition-base);
+    font-size: 24px;
+}
+
+.floating-menu-toggle:hover {
+    background-color: #0056b3;
+    transform: scale(1.1);
+    box-shadow: var(--shadow-xl);
+}
+
+.floating-menu-toggle:active {
+    transform: scale(0.95);
+}
+
+/* Container de Itens */
+.floating-menu-items {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height var(--transition-base);
+}
+
+.floating-menu-items.active {
+    max-height: 500px;
+}
+
+/* Itens do Menu */
+.floating-menu-item {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: var(--border-radius-md);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: var(--spacing-sm);
+    white-space: nowrap;
+    box-shadow: var(--shadow-md);
+}
+
+.floating-menu-item:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-color: var(--primary-color);
+    transform: translateX(-10px);
+}
+
+.floating-menu-item .material-icons {
+    font-size: 18px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .floating-menu {
+        bottom: var(--spacing-md);
+        left: var(--spacing-md);
+    }
+
+    .floating-menu-toggle {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+
+    .floating-menu-item {
+        padding: var(--spacing-sm) var(--spacing-md);
+        font-size: var(--font-size-xs);
+    }
+}
+
+/* Badge de Notificação (opcional) */
+.floating-menu-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: var(--danger-color);
+    color: var(--white);
+    width: 24px;
+    height: 24px;
+    border-radius: var(--border-radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--font-size-xs);
+    font-weight: bold;
+}

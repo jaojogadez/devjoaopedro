@@ -1,0 +1,30 @@
+/* ========================================
+   ARQUIVO PRINCIPAL - CSS
+   Este arquivo importa todos os módulos CSS
+   ======================================== */
+
+/* Estilos Base */
+@import url('./base/reset.css');
+@import url('./base/variables.css');
+@import url('./base/theme.css');
+
+/* Layouts */
+@import url('./layouts/header.css');
+@import url('./layouts/footer.css');
+@import url('./layouts/sidebar.css');
+
+/* Componentes */
+@import url('./components/buttons.css');
+@import url('./components/cards.css');
+@import url('./components/navbar.css');
+@import url('./components/floating-menu.css');
+
+/* Utilitários */
+@import url('./utils/spacing.css');
+@import url('./utils/typography.css');
+
+/* Estilos globais adicionais */
+html, body {
+    margin: 0;
+    padding: 0;
+}

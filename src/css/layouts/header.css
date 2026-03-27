@@ -1,0 +1,17 @@
+/* ========================================
+   HEADER
+   Estilos do header/cabeçalho
+   ======================================== */
+
+header {
+    background-color: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-color);
+    padding: var(--spacing-md) 0;
+    color: var(--text-primary);
+    transition: background-color var(--transition-base), color var(--transition-base), border-color var(--transition-base);
+}
+
+header h1 {
+    margin: 0;
+    font-size: var(--font-size-2xl);
+}

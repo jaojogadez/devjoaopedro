@@ -1,0 +1,49 @@
+/* ========================================
+   SIDEBAR
+   Estilos de barra lateral
+   ======================================== */
+
+.sidebar {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-sm);
+    transition: background-color var(--transition-base), color var(--transition-base);
+}
+
+.sidebar-item {
+    padding: var(--spacing-md) 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.sidebar-item:last-child {
+    border-bottom: none;
+}
+
+.sidebar-item a {
+    display: block;
+    color: var(--primary-color);
+    transition: color var(--transition-base);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.sidebar-item a:hover {
+    color: #0056b3;
+}
+
+/* Layout com sidebar */
+.layout-sidebar {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: var(--spacing-lg);
+}
+
+@media (max-width: 768px) {
+    .layout-sidebar {
+        grid-template-columns: 1fr;
+    }
+}

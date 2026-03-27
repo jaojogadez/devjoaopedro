@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Projeto - Demo</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="src/css/main.css">
+</head>
+<body>
+    <!-- NAVBAR / HEADER -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="navbar-brand">
+                <span class="material-icons navbar-logo">rocket_launch</span>
+                Meu Projeto
+            </a>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="Menu">
+                <span class="material-icons">menu</span>
+            </button>
+            <ul class="navbar-nav" id="navbarMenu">
+                <li><a href="#" class="active navbar-link"><span class="material-icons navbar-icon">home</span>Início</a></li>
+                <li><a href="#componentes" class="navbar-link"><span class="material-icons navbar-icon">inventory_2</span>Componentes</a></li>
+                <li><a href="#formulario" class="navbar-link"><span class="material-icons navbar-icon">description</span>Formulário</a></li>
+                <li><a href="#layout" class="navbar-link"><span class="material-icons navbar-icon">dashboard</span>Layout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HEADER PRINCIPAL -->
+    <header class="p-4">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 var(--spacing-lg);">
+            <h1 class="text-3xl font-bold mb-2">Bem-vindo ao Projeto</h1>
+            <p class="text-lg text-muted">Demonstração completa da estrutura criada: HTML, CSS, JavaScript, PHP e MySQL</p>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="app" class="p-4">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 var(--spacing-lg);">
+            
+            <!-- SEÇÃO 1: COMPONENTES VISUAIS -->
+            <section id="componentes" class="mb-5">
+                <h2 class="text-2xl font-bold mb-3"><span class="material-icons" style="vertical-align: middle; color: var(--primary-color);">inventory_2</span> Componentes Criados</h2>
+                
+                <!-- Grid de Cards -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--spacing-lg); margin-bottom: var(--spacing-xl);">
+                    
+                    <!-- Card 1: Sobre CSS -->
+                    <div class="card">
+                        <img src="https://via.placeholder.com/300x200" alt="CSS" class="card-img-top">
+                        <div class="card-header">
+                            <h3><span class="material-icons" style="vertical-align: middle;">palette</span> CSS Modularizado</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Estrutura CSS bem organizada com:</p>
+                            <ul style="margin: 0; padding-left: 20px;">
+                                <li>Variáveis CSS globais</li>
+                                <li>Componentes reutilizáveis</li>
+                                <li>Classes utilitárias</li>
+                                <li>Layouts responsivos</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-primary btn-sm">Saiba Mais</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Sobre JavaScript -->
+                    <div class="card">
+                        <img src="https://via.placeholder.com/300x200" alt="JavaScript" class="card-img-top">
+                        <div class="card-header">
+                            <h3><span class="material-icons" style="vertical-align: middle;">bolt</span> JavaScript Modular</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>JavaScript organizado com módulos ES6:</p>
+                            <ul style="margin: 0; padding-left: 20px;">
+                                <li>Módulos (DOM, API, Utils)</li>
+                                <li>Componentes reutilizáveis</li>
+                                <li>Cliente HTTP integrado</li>
+                                <li>Funções utilitárias</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-primary btn-sm">Saiba Mais</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Sobre Backend -->
+                    <div class="card">
+                        <img src="https://via.placeholder.com/300x200" alt="PHP" class="card-img-top">
+                        <div class="card-header">
+                            <h3><span class="material-icons" style="vertical-align: middle;">settings</span> Backend PHP (MVC)</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Backend robusto com padrão MVC:</p>
+                            <ul style="margin: 0; padding-left: 20px;">
+                                <li>Controllers e Models</li>
+                                <li>Roteamento de API</li>
+                                <li>Middleware de autenticação</li>
+                                <li>Banco de dados MySQL</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="btn btn-primary btn-sm">Saiba Mais</a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- SEÇÃO 2: BOTÕES -->
+            <section class="mb-5">
+                <h2 class="text-2xl font-bold mb-3"><span class="material-icons" style="vertical-align: middle; color: var(--primary-color);">radio_button_checked</span> Variações de Botões</h2>
+                
+                <div class="card p-4">
+                    <div class="card-body">
+                        <h4 class="text-lg font-semibold mb-3">Tipos de Botões</h4>
+                        <div style="display: flex; flex-wrap: wrap; gap: var(--spacing-md); margin-bottom: var(--spacing-lg);">
+                            <button class="btn btn-primary">Primário</button>
+                            <button class="btn btn-secondary">Secundário</button>
+                            <button class="btn btn-success">Sucesso</button>
+                            <button class="btn btn-danger">Perigo</button>
+                        </div>
+
+                        <h4 class="text-lg font-semibold mb-3">Tamanhos</h4>
+                        <div style="display: flex; flex-wrap: wrap; gap: var(--spacing-md); margin-bottom: var(--spacing-lg);">
+                            <button class="btn btn-primary btn-sm">Pequeno</button>
+                            <button class="btn btn-primary">Padrão</button>
+                            <button class="btn btn-primary btn-lg">Grande</button>
+                        </div>
+
+                        <h4 class="text-lg font-semibold mb-3">Estados</h4>
+                        <div style="display: flex; flex-wrap: wrap; gap: var(--spacing-md);">
+                            <button class="btn btn-primary">Normal</button>
+                            <button class="btn btn-primary" disabled>Desabilitado</button>
+                            <button class="btn btn-primary btn-block" style="max-width: 200px;">Bloco Completo</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SEÇÃO 3: TYPOGRAFIA -->
+            <section class="mb-5">
+                <h2 class="text-2xl font-bold mb-3"><span class="material-icons" style="vertical-align: middle; color: var(--primary-color);">text_fields</span> Tipografia e Utilitários</h2>
+                
+                <div class="card">
+                    <div class="card-body">
+                        <h4 class="text-lg font-semibold mb-3">Tamanhos de Texto</h4>
+                        <div class="text-xs mb-2">Texto XS (12px)</div>
+                        <div class="text-sm mb-2">Texto SM (14px)</div>
+                        <div class="text-md mb-2">Texto MD (16px) - Padrão</div>
+                        <div class="text-lg mb-2">Texto LG (18px)</div>
+                        <div class="text-xl mb-2">Texto XL (20px)</div>
+                        <div class="text-2xl mb-2">Texto 2XL (24px)</div>
+                        <div class="text-3xl mb-3">Texto 3XL (32px)</div>
+
+                        <h4 class="text-lg font-semibold mb-3 mt-4">Pesos de Fonte</h4>
+                        <div class="font-light mb-2">Font Light (300)</div>
+                        <div class="font-normal mb-2">Font Normal (400)</div>
+                        <div class="font-medium mb-2">Font Medium (500)</div>
+                        <div class="font-semibold mb-2">Font Semibold (600)</div>
+                        <div class="font-bold mb-3">Font Bold (700)</div>
+
+                        <h4 class="text-lg font-semibold mb-3 mt-4">Cores</h4>
+                        <div style="display: flex; gap: var(--spacing-md); flex-wrap: wrap;">
+                            <span class="text-primary">Texto Primário</span>
+                            <span class="text-secondary">Texto Secundário</span>
+                            <span class="text-success">Texto Sucesso</span>
+                            <span class="text-danger">Texto Perigo</span>
+                            <span class="text-warning">Texto Aviso</span>
+                            <span class="text-info">Texto Info</span>
+                            <span class="text-muted">Texto Muted</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SEÇÃO 4: FORMULÁRIO -->
+            <section id="formulario" class="mb-5">
+                <h2 class="text-2xl font-bold mb-3"><span class="material-icons" style="vertical-align: middle; color: var(--primary-color);">edit_note</span> Formulário de Exemplo</h2>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Cadastro de Usuário</h3>
+                    </div>
+                    <div class="card-body">
+                        <form id="demoForm" style="display: grid; gap: var(--spacing-md);">
+                            <div>
+                                <label for="name" style="display: block; margin-bottom: var(--spacing-sm); font-weight: 500;">Nome Completo</label>
+                                <input type="text" id="name" name="name" placeholder="João Silva" required style="width: 100%; padding: var(--spacing-sm); border: 1px solid var(--border-color); border-radius: var(--border-radius-md); background-color: var(--bg-primary); color: var(--text-primary);">
+                            </div>
+
+                            <div>
+                                <label for="email" style="display: block; margin-bottom: var(--spacing-sm); font-weight: 500;">Email</label>
+                                <input type="email" id="email" name="email" placeholder="joao@example.com" required style="width: 100%; padding: var(--spacing-sm); border: 1px solid var(--border-color); border-radius: var(--border-radius-md); background-color: var(--bg-primary); color: var(--text-primary);">
+                            </div>
+
+                            <div>
+                                <label for="message" style="display: block; margin-bottom: var(--spacing-sm); font-weight: 500;">Mensagem</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Sua mensagem aqui..." style="width: 100%; padding: var(--spacing-sm); border: 1px solid var(--border-color); border-radius: var(--border-radius-md); font-family: inherit; background-color: var(--bg-primary); color: var(--text-primary);"></textarea>
+                            </div>
+
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-md);">
+                                <button type="submit" class="btn btn-primary">Enviar</button>
+                                <button type="reset" class="btn btn-secondary">Limpar</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SEÇÃO 5: LAYOUT COM SIDEBAR -->
+            <section id="layout" class="mb-5">
+                <h2 class="text-2xl font-bold mb-3"><span class="material-icons" style="vertical-align: middle; color: var(--primary-color);">dashboard_customize</span> Layout com Sidebar</h2>
+                
+                <div class="layout-sidebar">
+                    <!-- Conteúdo Principal -->
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Conteúdo Principal</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Este é o conteúdo principal da página. A estrutura está organizada em um layout de duas colunas com a sidebar à direita.</p>
+                            <p class="mt-3">Você pode adicionar mais conteúdo aqui, como:</p>
+                            <ul style="margin: var(--spacing-md) 0; padding-left: 20px;">
+                                <li>Listas de items</li>
+                                <li>Parágrafos longos</li>
+                                <li>Mais componentes</li>
+                                <li>Seções aninhadas</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Sidebar -->
+                    <aside class="sidebar">
+                        <div class="sidebar-item">
+                            <a href="#inicio"><span class="material-icons" style="vertical-align: middle; font-size: 18px;">home</span> Início</a>
+                        </div>
+                        <div class="sidebar-item">
+                            <a href="#componentes"><span class="material-icons" style="vertical-align: middle; font-size: 18px;">inventory_2</span> Componentes</a>
+                        </div>
+                        <div class="sidebar-item">
+                            <a href="#formulario"><span class="material-icons" style="vertical-align: middle; font-size: 18px;">edit_note</span> Formulário</a>
+                        </div>
+                        <div class="sidebar-item">
+                            <a href="#layout"><span class="material-icons" style="vertical-align: middle; font-size: 18px;">dashboard_customize</span> Layout</a>
+                        </div>
+                        
+                        <div class="card-sm mt-3">
+                            <div class="card-header">
+                                <h4 class="text-sm"><span class="material-icons" style="vertical-align: middle; font-size: 18px;">lightbulb</span> Dica</h4>
+                            </div>
+                            <div class="card-body p-2">
+                                <p style="font-size: var(--font-size-sm); margin: 0;">Explore a estrutura de pastas para entender como tudo está organizado!</p>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+
+            <!-- SEÇÃO 6: ESPAÇAMENTO -->
+            <section class="mb-5">
+                <h2 class="text-2xl font-bold mb-3"><span class="material-icons" style="vertical-align: middle; color: var(--primary-color);">space_dashboard</span> Sistema de Espaçamento</h2>
+                
+                <div class="card">
+                    <div class="card-body">
+                        <p class="text-sm text-muted mb-3">Exemplos de classes utilitárias de espaçamento:</p>
+                        
+                        <div class="m-2 p-2" style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--border-radius-md); color: var(--text-primary);">
+                            m-2 p-2 (margin e padding)
+                        </div>
+                        
+                        <div class="mt-3 mb-3" style="background: var(--bg-secondary); padding: var(--spacing-md); border: 1px solid var(--border-color); border-radius: var(--border-radius-md); color: var(--text-primary);">
+                            mt-3 mb-3 (margin top e bottom)
+                        </div>
+                        
+                        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: var(--spacing-lg); padding: var(--spacing-lg); background: var(--bg-secondary); border-radius: var(--border-radius-md);">
+                            <div style="background: var(--bg-primary); padding: var(--spacing-md); border-radius: var(--border-radius-md); color: var(--text-primary);">gap-3</div>
+                            <div style="background: var(--bg-primary); padding: var(--spacing-md); border-radius: var(--border-radius-md); color: var(--text-primary);">gap-3</div>
+                            <div style="background: var(--bg-primary); padding: var(--spacing-md); border-radius: var(--border-radius-md); color: var(--text-primary);">gap-3</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SEÇÃO 7: RESUMO DA ESTRUTURA -->
+            <section class="mb-5">
+                <h2 class="text-2xl font-bold mb-3"><span class="material-icons" style="vertical-align: middle; color: var(--primary-color);">folder_open</span> Estrutura do Projeto</h2>
+                
+                <div class="card">
+                    <div class="card-body">
+                        <div style="background: var(--bg-secondary); color: var(--text-primary); padding: var(--spacing-lg); border-radius: var(--border-radius-md); overflow-x: auto; font-family: 'Courier New', monospace; font-size: var(--font-size-sm); line-height: 1.6; border: 1px solid var(--border-color);">
+<pre>projeto/
+├── public/              # Arquivos públicos
+├── src/
+│   ├── assets/         # Imagens, fontes, ícones
+│   ├── css/            # Estilos (modularizados)
+│   │   ├── base/       # Reset e variáveis
+│   │   ├── components/ # Botões, cards, navbar
+│   │   ├── layouts/    # Header, footer, sidebar
+│   │   └── utils/      # Spacing, typography
+│   ├── js/             # JavaScript (modular ES6)
+│   │   ├── modules/    # DOM, API, Utils
+│   │   ├── components/ # Navbar, Modal, Form
+│   │   └── app.js      # Ponto de entrada
+│   └── php/            # Backend (MVC)
+│       ├── config/     # Configurações
+│       ├── controllers/# Lógica de negócio
+│       ├── models/     # Acesso a dados
+│       ├── middleware/ # Autenticação, etc
+│       └── utils/      # Funções auxiliares
+├── database/           # Migrações e seeds
+├── index.html          # Página principal
+├── .env.example        # Variáveis de ambiente
+└── STRUCTURE.md        # Documentação</pre>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="mt-5">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><span class="material-icons" style="vertical-align: middle;">info</span> Sobre</h3>
+                <p>Estrutura escalável e profissional para projetos web modernos.</p>
+            </div>
+            <div class="footer-section">
+                <h3><span class="material-icons" style="vertical-align: middle;">school</span> Documentação</h3>
+                <ul>
+                    <li><a href="#">STRUCTURE.md</a></li>
+                    <li><a href="#">README.md</a></li>
+                    <li><a href="#">Guia de Estilo</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3><span class="material-icons" style="vertical-align: middle;">code</span> Tecnologias</h3>
+                <ul>
+                    <li><a href="#">HTML5</a></li>
+                    <li><a href="#">CSS3</a></li>
+                    <li><a href="#">JavaScript ES6</a></li>
+                    <li><a href="#">PHP</a></li>
+                    <li><a href="#">MySQL</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3><span class="material-icons" style="vertical-align: middle;">link</span> Links Rápidos</h3>
+                <ul>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Documentação</a></li>
+                    <li><a href="#">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+        <div style="text-align: center; padding-top: var(--spacing-lg); border-top: 1px solid var(--gray-700);">
+            <p>&copy; 2026 Meu Projeto. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    
+    <!-- FLOATING MENU -->
+    <div class="floating-menu">
+        <button class="floating-menu-toggle" aria-label="Menu flutuante">
+            <span class="material-icons">menu</span>
+        </button>
+        <div class="floating-menu-items">
+            <button class="floating-menu-item" data-action="theme" aria-label="Alternar tema">
+                <span class="material-icons">dark_mode</span>
+                Tema
+            </button>
+            <button class="floating-menu-item" data-action="top" aria-label="Ir para o topo">
+                <span class="material-icons">arrow_upward</span>
+                Topo
+            </button>
+            <button class="floating-menu-item" data-action="share" aria-label="Compartilhar">
+                <span class="material-icons">share</span>
+                Compartilhar
+            </button>
+            <button class="floating-menu-item" data-action="feedback" aria-label="Enviar feedback">
+                <span class="material-icons">feedback</span>
+                Feedback
+            </button>
+            <button class="floating-menu-item" data-action="settings" aria-label="Configurações">
+                <span class="material-icons">settings</span>
+                Config
+            </button>
+        </div>
+    </div>
+    
+    <script src="src/js/app.js" type="module"></script>
+</body>
+</html>
